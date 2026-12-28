@@ -140,7 +140,7 @@ put this template in `~/.config/matugen/templates/xournalpp-recolor-sync.json`:
 ```
 
 then add this config to your `~/.config/matugen/config.toml`
-```
+```toml
 [config]
 # ...
 [templates.xournalpp]
@@ -158,10 +158,11 @@ put this template in `~/.config/wal/templates/xournalpp-recolor-sync.json`:
   "dark": "{foreground}",
   "light": "{background}"
 }
+```
 regenerate your colors and run:
+
 ```bash 
 ln -s ~/.cache/wal/xournalpp-recolor-sync.json ~/.config/xournalpp/plugin-settings/xournalpp-recolor-sync/recolor.json
-```
 ```
 
 ## AI Disclaimer
