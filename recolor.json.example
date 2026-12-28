@@ -1,0 +1,7 @@
+{
+  "_comment": "Copy to ~/.config/xournalpp/plugin-settings/xournalpp-recolor-sync/recolor.json and edit. Any subset of enabled, sidebar, dark, light may be present; edit and save the file to apply changes.",
+  "enabled": true,
+  "sidebar": true,
+  "dark": "#FF202020",
+  "light": "#FFF5F5F5"
+}
